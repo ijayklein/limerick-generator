@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limerick Generator - Creative Poetry from Your Words</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 Limerick Generator 🎭</h1>
+            <p>Transform any three words into delightful poetry!</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <div class="word-inputs">
+                    <h2>Enter Your Three Words</h2>
+                    <div class="input-group">
+                        <label for="word1">First Word:</label>
+                        <input type="text" id="word1" placeholder="e.g., cat" maxlength="20">
+                    </div>
+                    <div class="input-group">
+                        <label for="word2">Second Word:</label>
+                        <input type="text" id="word2" placeholder="e.g., moon" maxlength="20">
+                    </div>
+                    <div class="input-group">
+                        <label for="word3">Third Word:</label>
+                        <input type="text" id="word3" placeholder="e.g., dance" maxlength="20">
+                    </div>
+                    <button id="generate-btn" class="generate-button">
+                        ✨ Generate Limericks ✨
+                    </button>
+                </div>
+
+                <div class="instructions">
+                    <h3>How it works:</h3>
+                    <ul>
+                        <li>Enter any three words that inspire you</li>
+                        <li>Click the generate button</li>
+                        <li>Enjoy both a funny and sad limerick</li>
+                        <li>Share your favorites with friends!</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <div class="limerick-container" id="funny-limerick">
+                    <div class="limerick-header funny">
+                        <h3>😄 Funny Limerick</h3>
+                        <span class="mood-indicator">Cheerful & Witty</span>
+                    </div>
+                    <div class="limerick-content">
+                        <p class="placeholder">Enter three words and click generate to see your funny limerick!</p>
+                    </div>
+                </div>
+
+                <div class="limerick-container" id="sad-limerick">
+                    <div class="limerick-header sad">
+                        <h3>😢 Sad Limerick</h3>
+                        <span class="mood-indicator">Melancholy & Poignant</span>
+                    </div>
+                    <div class="limerick-content">
+                        <p class="placeholder">Enter three words and click generate to see your sad limerick!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="examples-section">
+            <h3>Example Limericks</h3>
+            <div class="example-grid">
+                <div class="example-card">
+                    <h4>Words: cat, moon, dance</h4>
+                    <div class="example-funny">
+                        <strong>Funny:</strong><br>
+                        There once was a cat from France,<br>
+                        Who loved to moon-dance,<br>
+                        It wiggled its tail,<br>
+                        Without any fail,<br>
+                        And put everyone in a trance!
+                    </div>
+                </div>
+                <div class="example-card">
+                    <h4>Words: rain, book, smile</h4>
+                    <div class="example-sad">
+                        <strong>Sad:</strong><br>
+                        A book sat alone in the rain,<br>
+                        Its smile washed away by the pain,<br>
+                        The pages grew wet,<br>
+                        With stories of regret,<br>
+                        Never to be read again.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
