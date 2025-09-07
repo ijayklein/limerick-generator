@@ -2,6 +2,10 @@
 
 A creative web application that transforms any three words into delightful poetry! Generate both funny and sad limericks with beautiful animations and a modern interface.
 
+## 🌐 Live Demo
+
+**Try it now**: [https://ijayklein.github.io/limerick-generator/](https://ijayklein.github.io/limerick-generator/)
+
 ## ✨ Features
 
 - **Three Word Input**: Enter any three words to inspire your limericks
